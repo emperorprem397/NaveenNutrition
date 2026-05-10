@@ -6,8 +6,21 @@
   <meta name="robots" content="index, follow"/>
   <meta name="description" content="Naveen Nutrition – Jodhpur's most trusted supplement store. Authentic whey protein, mass gainers, creatine & more. Fast delivery in Jodhpur, Rajasthan."/>
   <meta name="keywords" content="supplement store Jodhpur, whey protein Jodhpur, gym supplements Rajasthan, Naveen Nutrition, protein powder Jodhpur"/>
+
+  <!-- Open Graph / WhatsApp Link Preview -->
   <meta property="og:title" content="Naveen Nutrition | Jodhpur's Trusted Supplement Store"/>
   <meta property="og:description" content="Jodhpur's most trusted supplement store. Authentic whey protein, mass gainers, creatine and more. Fast delivery available."/>
+  <meta property="og:image" content="images/logo.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:url" content="https://naveennutrition.in/"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="Naveen Nutrition"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Naveen Nutrition | Fuel · Build · Perform"/>
+  <meta name="twitter:description" content="Jodhpur's most trusted supplement store."/>
+  <meta name="twitter:image" content="images/logo.png"/>
+
   <title>Naveen Nutrition | Fuel · Build · Perform</title>
   <link rel="icon" type="image/png" href="images/logo.png"/>
   <link rel="stylesheet" href="css/style.css"/>
@@ -16,6 +29,25 @@
 </head>
 <body>
 
+<!-- ===== TICKER BAR ===== -->
+<div class="ticker-bar">
+  <div class="ticker-track">
+    <span><i class="fas fa-star"></i> 4.9 Google Rated</span>
+    <span><i class="fas fa-shield-halved"></i> 100% Authentic Products</span>
+    <span><i class="fas fa-truck-fast"></i> Fast Home Delivery in Jodhpur</span>
+    <span><i class="fas fa-certificate"></i> Authorised Dealer – All Top Brands</span>
+    <span><i class="fab fa-whatsapp"></i> Order on WhatsApp Instantly</span>
+    <span><i class="fas fa-dumbbell"></i> Expert Supplement Advice FREE</span>
+    <span><i class="fas fa-star"></i> 352+ Happy Customers</span>
+    <span><i class="fas fa-shield-halved"></i> 100% Authentic Products</span>
+    <span><i class="fas fa-truck-fast"></i> Fast Home Delivery in Jodhpur</span>
+    <span><i class="fas fa-certificate"></i> Authorised Dealer – All Top Brands</span>
+    <span><i class="fab fa-whatsapp"></i> Order on WhatsApp Instantly</span>
+    <span><i class="fas fa-dumbbell"></i> Expert Supplement Advice FREE</span>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
 <nav class="navbar" id="navbar">
   <div class="nav-container">
     <a href="#home" class="nav-logo">
@@ -40,12 +72,15 @@
   </div>
 </nav>
 
+<!-- ===== HERO ===== -->
 <section class="hero" id="home">
   <div class="slideshow">
     <div class="slide active" style="background-image:url('images/store1.jpg')"></div>
     <div class="slide" style="background-image:url('images/store2.jpg')"></div>
     <div class="slide" style="background-image:url('images/store3.jpg')"></div>
     <div class="slide" style="background-image:url('images/store6.jpg')"></div>
+    <div class="slide" style="background-image:url('images/store7.jpg')"></div>
+    <div class="slide" style="background-image:url('images/store8.jpg')"></div>
   </div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
@@ -55,6 +90,7 @@
     <div class="hero-badges">
       <span class="badge"><i class="fas fa-star"></i> 4.9 Google Rated</span>
       <span class="badge"><i class="fas fa-shield-halved"></i> 100% Authentic</span>
+      <span class="badge auth-badge"><i class="fas fa-certificate"></i> Authorised Dealer</span>
       <span class="badge"><i class="fas fa-truck"></i> Home Delivery</span>
     </div>
     <div class="hero-btns">
@@ -67,10 +103,13 @@
     <span class="dot" data-index="1"></span>
     <span class="dot" data-index="2"></span>
     <span class="dot" data-index="3"></span>
+    <span class="dot" data-index="4"></span>
+    <span class="dot" data-index="5"></span>
   </div>
   <div class="scroll-hint"><i class="fas fa-chevron-down"></i></div>
 </section>
 
+<!-- ===== STATS BAR ===== -->
 <section class="stats-bar">
   <div class="stats-container">
     <div class="stat-item"><span class="stat-num">4.9 <i class="fas fa-star"></i></span><span class="stat-label">Google Rating</span></div>
@@ -79,10 +118,29 @@
     <div class="stat-divider"></div>
     <div class="stat-item"><span class="stat-num">50+</span><span class="stat-label">Products</span></div>
     <div class="stat-divider"></div>
+    <div class="stat-item"><span class="stat-num">10+</span><span class="stat-label">Brands</span></div>
+    <div class="stat-divider"></div>
     <div class="stat-item"><span class="stat-num">100%</span><span class="stat-label">Authentic</span></div>
   </div>
 </section>
 
+<!-- ===== AUTHORISED DEALER BADGE ===== -->
+<section class="dealer-section">
+  <div class="dealer-container">
+    <div class="dealer-badge-wrap">
+      <div class="dealer-icon"><i class="fas fa-certificate"></i></div>
+      <div class="dealer-text">
+        <h3>Authorised Dealer</h3>
+        <p>Official authorised dealer for Optimum Nutrition, MuscleBlaze, MuscleTech, ibelieveIn, GNC & more. Every product is 100% genuine with manufacturer warranty.</p>
+      </div>
+      <div class="dealer-brands-mini">
+        <span>ON</span><span>MB</span><span>MT</span><span>GNC</span><span>iBi</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURED PRODUCTS ===== -->
 <section class="featured" id="featured">
   <div class="section-container">
     <div class="section-header">
@@ -90,9 +148,10 @@
       <p class="section-sub">Top picks — best sellers from our store</p>
     </div>
     <div class="featured-grid">
+
       <div class="feat-card">
         <div class="feat-img-wrap">
-          <div class="feat-img-placeholder creatine"><i class="fas fa-flask"></i><span>Creatine</span></div>
+          <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=500&h=220&fit=crop&q=80" alt="Creatine Monohydrate" class="feat-img"/>
           <div class="feat-tag">Best Seller</div>
         </div>
         <div class="feat-info">
@@ -107,9 +166,10 @@
           <a href="https://wa.me/919999999999?text=Hi! I'm interested in MuscleTech Platinum Creatine." target="_blank" class="feat-btn"><i class="fab fa-whatsapp"></i> Order Now</a>
         </div>
       </div>
+
       <div class="feat-card feat-highlight">
         <div class="feat-img-wrap">
-          <div class="feat-img-placeholder whey"><i class="fas fa-jar"></i><span>Whey</span></div>
+          <img src="https://images.unsplash.com/photo-1616279969965-955de85c27a4?w=500&h=220&fit=crop&q=80" alt="ON Gold Standard Whey" class="feat-img"/>
           <div class="feat-tag popular">Most Popular</div>
         </div>
         <div class="feat-info">
@@ -124,9 +184,10 @@
           <a href="https://wa.me/919999999999?text=Hi! I'm interested in ON Gold Standard Whey." target="_blank" class="feat-btn"><i class="fab fa-whatsapp"></i> Order Now</a>
         </div>
       </div>
+
       <div class="feat-card">
         <div class="feat-img-wrap">
-          <div class="feat-img-placeholder mass"><i class="fas fa-weight-scale"></i><span>Mass Gainer</span></div>
+          <img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?w=500&h=220&fit=crop&q=80" alt="Pure Gain Mass Gainer" class="feat-img"/>
           <div class="feat-tag">Top Pick</div>
         </div>
         <div class="feat-info">
@@ -141,9 +202,10 @@
           <a href="https://wa.me/919999999999?text=Hi! I'm interested in Pure Gain Hard Gainer." target="_blank" class="feat-btn"><i class="fab fa-whatsapp"></i> Order Now</a>
         </div>
       </div>
+
       <div class="feat-card">
         <div class="feat-img-wrap">
-          <div class="feat-img-placeholder isolate"><i class="fas fa-vial"></i><span>Pre-Workout</span></div>
+          <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?w=500&h=220&fit=crop&q=80" alt="Fury Pre-Workout" class="feat-img"/>
           <div class="feat-tag">Energy</div>
         </div>
         <div class="feat-info">
@@ -158,6 +220,7 @@
           <a href="https://wa.me/919999999999?text=Hi! I'm interested in Fury Pre-Workout." target="_blank" class="feat-btn"><i class="fab fa-whatsapp"></i> Order Now</a>
         </div>
       </div>
+
     </div>
     <div class="view-more-wrap">
       <a href="#products" class="btn-secondary">View All Products <i class="fas fa-arrow-right"></i></a>
@@ -165,6 +228,7 @@
   </div>
 </section>
 
+<!-- ===== WHY US ===== -->
 <section class="why-us">
   <div class="section-container">
     <div class="section-header">
@@ -180,6 +244,7 @@
   </div>
 </section>
 
+<!-- ===== ALL PRODUCTS ===== -->
 <section class="products" id="products">
   <div class="section-container">
     <div class="section-header">
@@ -192,21 +257,202 @@
       <button class="filter-btn" data-filter="mass">Mass Gainers</button>
       <button class="filter-btn" data-filter="isolate">Isolate</button>
       <button class="filter-btn" data-filter="preworkout">Pre-Workout</button>
-      <button class="filter-btn" data-filter="vitamins">Vitamins</button>
+      <button class="filter-btn" data-filter="vitamins">Vitamins & More</button>
     </div>
     <div class="products-grid" id="productsGrid">
-      <div class="product-card" data-category="whey"><div class="product-badge">Best Seller</div><div class="product-icon"><i class="fas fa-jar"></i></div><div class="product-brand">Optimum Nutrition</div><h3 class="product-name">Gold Standard 100% Whey</h3><p class="product-desc">24g protein per serving. Classic chocolate & vanilla flavours.</p><div class="product-price-row"><span class="p-mrp">₹6,299</span><span class="p-sale">₹5,499</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in ON Gold Standard Whey." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="whey"><div class="product-icon"><i class="fas fa-jar"></i></div><div class="product-brand">MuscleBlaze</div><h3 class="product-name">Biozyme Performance Whey</h3><p class="product-desc">Enhanced absorption. 25g protein per serving with digestive enzymes.</p><div class="product-price-row"><span class="p-mrp">₹4,999</span><span class="p-sale">₹4,299</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in MuscleBlaze Biozyme Whey." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="whey"><div class="product-badge">Popular</div><div class="product-icon"><i class="fas fa-jar"></i></div><div class="product-brand">Ripped Whey</div><h3 class="product-name">Ripped Whey Protein</h3><p class="product-desc">Lean muscle formula with added fat burners. Perfect for cutting.</p><div class="product-price-row"><span class="p-mrp">₹3,999</span><span class="p-sale">₹3,499</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in Ripped Whey Protein." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="whey"><div class="product-icon"><i class="fas fa-jar"></i></div><div class="product-brand">Profit Whey</div><h3 class="product-name">Profit 100% Whey</h3><p class="product-desc">High quality concentrate. Great taste, great gains at affordable price.</p><div class="product-price-row"><span class="p-mrp">₹2,999</span><span class="p-sale">₹2,599</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in Profit Whey Protein." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="isolate"><div class="product-badge">Premium</div><div class="product-icon"><i class="fas fa-flask"></i></div><div class="product-brand">Muscle Isolate</div><h3 class="product-name">Muscle Isolate Protein</h3><p class="product-desc">Pure isolate protein. High absorption for lean muscle gains.</p><div class="product-price-row"><span class="p-mrp">₹5,999</span><span class="p-sale">₹5,199</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in Muscle Isolate Protein." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="isolate"><div class="product-icon"><i class="fas fa-flask"></i></div><div class="product-brand">MuscleBlaze</div><h3 class="product-name">Raw Whey Isolate 90%</h3><p class="product-desc">90% protein. Unflavoured raw isolate for clean bulking.</p><div class="product-price-row"><span class="p-mrp">₹5,499</span><span class="p-sale">₹4,799</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in MuscleBlaze Raw Whey Isolate." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="mass"><div class="product-badge">Best Seller</div><div class="product-icon"><i class="fas fa-weight-scale"></i></div><div class="product-brand">ibelieveIn</div><h3 class="product-name">Pure Gain Hard Gainer</h3><p class="product-desc">Chocolate Peanut Butter. Hard Gainer Bulk Phase Formula 3KG.</p><div class="product-price-row"><span class="p-mrp">₹3,499</span><span class="p-sale">₹2,999</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in Pure Gain Hard Gainer." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="mass"><div class="product-icon"><i class="fas fa-weight-scale"></i></div><div class="product-brand">MuscleTech</div><h3 class="product-name">Mass Tech Extreme 2000</h3><p class="product-desc">2000 calories, 80g protein per serving. Ultimate mass formula.</p><div class="product-price-row"><span class="p-mrp">₹6,999</span><span class="p-sale">₹5,999</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in MuscleTech Mass Tech Extreme." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="preworkout"><div class="product-badge">Energy</div><div class="product-icon"><i class="fas fa-bolt"></i></div><div class="product-brand">Fury</div><h3 class="product-name">Fury Pre-Workout</h3><p class="product-desc">Explosive energy nutraceutical. Maximise every training session.</p><div class="product-price-row"><span class="p-mrp">₹2,999</span><span class="p-sale">₹2,499</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in Fury Pre-Workout." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="vitamins"><div class="product-icon"><i class="fas fa-capsules"></i></div><div class="product-brand">Carbamide Forte</div><h3 class="product-name">Shilajit Pure Resin</h3><p class="product-desc">Natural Shilajit extract. Boosts stamina, strength and vitality.</p><div class="product-price-row"><span class="p-mrp">₹1,999</span><span class="p-sale">₹1,699</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in Shilajit Pure Resin." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="vitamins"><div class="product-icon"><i class="fas fa-capsules"></i></div><div class="product-brand">MuscleTech</div><h3 class="product-name">Platinum Creatine</h3><p class="product-desc">Pure micronised creatine monohydrate. More strength & power.</p><div class="product-price-row"><span class="p-mrp">₹1,799</span><span class="p-sale">₹1,299</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in MuscleTech Platinum Creatine." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
-      <div class="product-card" data-category="whey"><div class="product-icon"><i class="fas fa-jar"></i></div><div class="product-brand">MyFitness</div><h3 class="product-name">Chocolate Peanut Butter Crunchy</h3><p class="product-desc">1.25kg crunchy peanut butter. High protein, healthy fats, zero added sugar.</p><div class="product-price-row"><span class="p-mrp">₹999</span><span class="p-sale">₹849</span></div><a href="https://wa.me/919999999999?text=Hi! Interested in MyFitness Chocolate Peanut Butter." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a></div>
+
+      <!-- WHEY PROTEIN -->
+      <div class="product-card" data-category="whey">
+        <div class="product-badge">Best Seller</div>
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=400&h=220&fit=crop&q=80" alt="ON Gold Standard Whey" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">Optimum Nutrition</div>
+          <h3 class="product-name">Gold Standard 100% Whey</h3>
+          <p class="product-desc">24g protein per serving. Classic chocolate & vanilla flavours.</p>
+          <div class="product-price-row"><span class="p-mrp">₹6,299</span><span class="p-sale">₹5,499</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in ON Gold Standard Whey." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="whey">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1616279969965-955de85c27a4?w=400&h=220&fit=crop&q=80" alt="MuscleBlaze Biozyme" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">MuscleBlaze</div>
+          <h3 class="product-name">Biozyme Performance Whey</h3>
+          <p class="product-desc">Enhanced absorption. 25g protein per serving with digestive enzymes.</p>
+          <div class="product-price-row"><span class="p-mrp">₹4,999</span><span class="p-sale">₹4,299</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in MuscleBlaze Biozyme Whey." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="whey">
+        <div class="product-badge">Popular</div>
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=220&fit=crop&q=80" alt="Ripped Whey" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">Ripped Whey</div>
+          <h3 class="product-name">Ripped Whey Protein</h3>
+          <p class="product-desc">Lean muscle formula with added fat burners. Perfect for cutting.</p>
+          <div class="product-price-row"><span class="p-mrp">₹3,999</span><span class="p-sale">₹3,499</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in Ripped Whey Protein." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="whey">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=220&fit=crop&q=80" alt="Profit Whey" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">Profit Whey</div>
+          <h3 class="product-name">Profit 100% Whey</h3>
+          <p class="product-desc">High quality concentrate. Great taste, great gains at affordable price.</p>
+          <div class="product-price-row"><span class="p-mrp">₹2,999</span><span class="p-sale">₹2,599</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in Profit Whey Protein." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="whey">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?w=400&h=220&fit=crop&q=80" alt="Peanut Butter" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">MyFitness</div>
+          <h3 class="product-name">Chocolate Peanut Butter Crunchy</h3>
+          <p class="product-desc">1.25kg crunchy peanut butter. High protein, healthy fats, zero added sugar.</p>
+          <div class="product-price-row"><span class="p-mrp">₹999</span><span class="p-sale">₹849</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in MyFitness Chocolate Peanut Butter." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <!-- ISOLATE -->
+      <div class="product-card" data-category="isolate">
+        <div class="product-badge">Premium</div>
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=400&h=220&fit=crop&q=80" alt="Muscle Isolate" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">Muscle Isolate</div>
+          <h3 class="product-name">Muscle Isolate Protein</h3>
+          <p class="product-desc">Pure isolate protein. High absorption for lean muscle gains.</p>
+          <div class="product-price-row"><span class="p-mrp">₹5,999</span><span class="p-sale">₹5,199</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in Muscle Isolate Protein." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="isolate">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=400&h=220&fit=crop&q=80" alt="Raw Whey Isolate" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">MuscleBlaze</div>
+          <h3 class="product-name">Raw Whey Isolate 90%</h3>
+          <p class="product-desc">90% protein. Unflavoured raw isolate for clean bulking.</p>
+          <div class="product-price-row"><span class="p-mrp">₹5,499</span><span class="p-sale">₹4,799</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in MuscleBlaze Raw Whey Isolate." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <!-- MASS GAINERS -->
+      <div class="product-card" data-category="mass">
+        <div class="product-badge">Best Seller</div>
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1532384748853-8f54a8f476e2?w=400&h=220&fit=crop&q=80" alt="Pure Gain Hard Gainer" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">ibelieveIn</div>
+          <h3 class="product-name">Pure Gain Hard Gainer</h3>
+          <p class="product-desc">Chocolate Peanut Butter. Hard Gainer Bulk Phase Formula 3KG.</p>
+          <div class="product-price-row"><span class="p-mrp">₹3,499</span><span class="p-sale">₹2,999</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in Pure Gain Hard Gainer." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="mass">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=400&h=220&fit=crop&q=80" alt="Mass Tech Extreme" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">MuscleTech</div>
+          <h3 class="product-name">Mass Tech Extreme 2000</h3>
+          <p class="product-desc">2000 calories, 80g protein per serving. Ultimate mass formula.</p>
+          <div class="product-price-row"><span class="p-mrp">₹6,999</span><span class="p-sale">₹5,999</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in MuscleTech Mass Tech Extreme." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <!-- PRE-WORKOUT -->
+      <div class="product-card" data-category="preworkout">
+        <div class="product-badge">Energy</div>
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?w=400&h=220&fit=crop&q=80" alt="Fury Pre-Workout" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">Fury</div>
+          <h3 class="product-name">Fury Pre-Workout</h3>
+          <p class="product-desc">Explosive energy nutraceutical. Maximise every training session.</p>
+          <div class="product-price-row"><span class="p-mrp">₹2,999</span><span class="p-sale">₹2,499</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in Fury Pre-Workout." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="preworkout">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&h=220&fit=crop&q=80" alt="Pre-Workout Pump" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">GNC</div>
+          <h3 class="product-name">AMP Gold Series Pre-Workout</h3>
+          <p class="product-desc">Advanced pre-workout formula. Enhanced pump, focus and endurance.</p>
+          <div class="product-price-row"><span class="p-mrp">₹3,499</span><span class="p-sale">₹2,999</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in GNC AMP Pre-Workout." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <!-- VITAMINS & MORE -->
+      <div class="product-card" data-category="vitamins">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1550572017-edd951aa8ca8?w=400&h=220&fit=crop&q=80" alt="Creatine Monohydrate" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">MuscleTech</div>
+          <h3 class="product-name">Platinum Creatine</h3>
+          <p class="product-desc">Pure micronised creatine monohydrate. More strength & power.</p>
+          <div class="product-price-row"><span class="p-mrp">₹1,799</span><span class="p-sale">₹1,299</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in MuscleTech Platinum Creatine." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="vitamins">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=400&h=220&fit=crop&q=80" alt="Shilajit" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">Carbamide Forte</div>
+          <h3 class="product-name">Shilajit Pure Resin</h3>
+          <p class="product-desc">Natural Shilajit extract. Boosts stamina, strength and vitality.</p>
+          <div class="product-price-row"><span class="p-mrp">₹1,999</span><span class="p-sale">₹1,699</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in Shilajit Pure Resin." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
+      <div class="product-card" data-category="vitamins">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?w=400&h=220&fit=crop&q=80" alt="Fish Oil Omega 3" class="product-img" loading="lazy"/>
+        </div>
+        <div class="product-info">
+          <div class="product-brand">HealthKart</div>
+          <h3 class="product-name">Omega-3 Fish Oil 1000mg</h3>
+          <p class="product-desc">Heart, joint & brain health. 180 softgels with EPA & DHA.</p>
+          <div class="product-price-row"><span class="p-mrp">₹999</span><span class="p-sale">₹799</span></div>
+          <a href="https://wa.me/919999999999?text=Hi! Interested in Omega-3 Fish Oil." target="_blank" class="order-btn"><i class="fab fa-whatsapp"></i> Order</a>
+        </div>
+      </div>
+
     </div>
     <div class="view-more-wrap">
       <a href="https://wa.me/919999999999?text=Hi! Please share your complete product catalogue." target="_blank" class="btn-primary"><i class="fab fa-whatsapp"></i> Full Catalogue on WhatsApp</a>
@@ -214,6 +460,7 @@
   </div>
 </section>
 
+<!-- ===== STORE GALLERY ===== -->
 <section class="store-gallery" id="store">
   <div class="section-container">
     <div class="section-header">
@@ -225,7 +472,7 @@
       <div class="gallery-item"><img src="images/store3.jpg" alt="Isolate Section"/><div class="gallery-overlay"><span><i class="fas fa-flask"></i> Isolate Section</span></div></div>
       <div class="gallery-item"><img src="images/store6.jpg" alt="Pre-Workout Section"/><div class="gallery-overlay"><span><i class="fas fa-bolt"></i> Pre-Workout Range</span></div></div>
       <div class="gallery-item"><img src="images/store7.jpg" alt="Stock"/><div class="gallery-overlay"><span><i class="fas fa-warehouse"></i> Always In Stock</span></div></div>
-      <div class="gallery-item"><img src="images/store8.jpg" alt="Peanut Butter"/><div class="gallery-overlay"><span><i class="fas fa-jar"></i> Peanut Butter Range</span></div></div>
+      <div class="gallery-item"><img src="images/store8.jpg" alt="Product Range"/><div class="gallery-overlay"><span><i class="fas fa-jar"></i> Premium Range</span></div></div>
     </div>
     <div class="gallery-cta">
       <i class="fas fa-location-dot"></i>
@@ -235,6 +482,7 @@
   </div>
 </section>
 
+<!-- ===== ABOUT ===== -->
 <section class="about" id="about">
   <div class="section-container">
     <div class="about-grid">
@@ -249,7 +497,7 @@
           <div class="about-feat"><i class="fas fa-check-circle"></i> Home Delivery in Jodhpur</div>
           <div class="about-feat"><i class="fas fa-check-circle"></i> In-store Pick-up Available</div>
           <div class="about-feat"><i class="fas fa-check-circle"></i> 4.9 ⭐ Google Rated (352 reviews)</div>
-          <div class="about-feat"><i class="fas fa-check-circle"></i> 10+ Premium Brands</div>
+          <div class="about-feat"><i class="fas fa-check-circle"></i> Authorised Dealer – 10+ Brands</div>
         </div>
       </div>
       <div class="about-logo-wrap">
@@ -264,7 +512,7 @@
   </div>
 </section>
 
-<!-- Team Photo Section -->
+<!-- ===== TEAM SECTION ===== -->
 <section class="team-section">
   <div class="section-container">
     <div class="section-header">
@@ -281,15 +529,66 @@
   </div>
 </section>
 
+<!-- ===== BRANDS MARQUEE ===== -->
 <section class="brands">
   <div class="section-container">
     <h2 class="section-title">BRANDS WE <span class="accent-text">CARRY</span></h2>
-    <div class="brands-grid">
-      <div class="brand-pill">Optimum Nutrition</div><div class="brand-pill">MuscleBlaze</div><div class="brand-pill">GNC</div><div class="brand-pill">MuscleTech</div><div class="brand-pill">ibelieveIn</div><div class="brand-pill">Fury</div><div class="brand-pill">MyFitness</div><div class="brand-pill">Carbamide Forte</div><div class="brand-pill">Anabolic Mass</div><div class="brand-pill">& Many More</div>
+  </div>
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <div class="brand-pill">Optimum Nutrition</div>
+      <div class="brand-pill">MuscleBlaze</div>
+      <div class="brand-pill">GNC</div>
+      <div class="brand-pill">MuscleTech</div>
+      <div class="brand-pill">ibelieveIn</div>
+      <div class="brand-pill">Fury</div>
+      <div class="brand-pill">MyFitness</div>
+      <div class="brand-pill">Carbamide Forte</div>
+      <div class="brand-pill">Anabolic Mass</div>
+      <div class="brand-pill">HealthKart</div>
+      <div class="brand-pill">Mutant Whey</div>
+      <div class="brand-pill">Ripped Whey</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="brand-pill">Optimum Nutrition</div>
+      <div class="brand-pill">MuscleBlaze</div>
+      <div class="brand-pill">GNC</div>
+      <div class="brand-pill">MuscleTech</div>
+      <div class="brand-pill">ibelieveIn</div>
+      <div class="brand-pill">Fury</div>
+      <div class="brand-pill">MyFitness</div>
+      <div class="brand-pill">Carbamide Forte</div>
+      <div class="brand-pill">Anabolic Mass</div>
+      <div class="brand-pill">HealthKart</div>
+      <div class="brand-pill">Mutant Whey</div>
+      <div class="brand-pill">Ripped Whey</div>
     </div>
   </div>
 </section>
 
+<!-- ===== GOOGLE REVIEW TICKER ===== -->
+<section class="review-ticker-section">
+  <div class="review-ticker-header">
+    <i class="fab fa-google"></i>
+    <span>What our customers say</span>
+    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> 4.9</div>
+  </div>
+  <div class="review-ticker-wrap">
+    <div class="review-ticker-track">
+      <div class="review-chip">"Best supplement store in Jodhpur! 100% original products." — Rahul S.</div>
+      <div class="review-chip">"Great prices, fast delivery, highly recommend Naveen Nutrition!" — Vikram P.</div>
+      <div class="review-chip">"Expert advice helped me choose the right protein. Amazing service!" — Arjun M.</div>
+      <div class="review-chip">"Finally found a store I can trust. All products genuine & sealed." — Rohit K.</div>
+      <div class="review-chip">"Ordered on WhatsApp, got delivery same day. Awesome!" — Suresh T.</div>
+      <div class="review-chip">"Best supplement store in Jodhpur! 100% original products." — Rahul S.</div>
+      <div class="review-chip">"Great prices, fast delivery, highly recommend Naveen Nutrition!" — Vikram P.</div>
+      <div class="review-chip">"Expert advice helped me choose the right protein. Amazing service!" — Arjun M.</div>
+      <div class="review-chip">"Finally found a store I can trust. All products genuine & sealed." — Rohit K.</div>
+      <div class="review-chip">"Ordered on WhatsApp, got delivery same day. Awesome!" — Suresh T.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
 <section class="contact" id="contact">
   <div class="section-container">
     <div class="section-header">
@@ -307,7 +606,18 @@
         <h3>Send a Message</h3>
         <input type="text" placeholder="Your Name" id="formName" required/>
         <input type="tel" placeholder="Your Phone Number" id="formPhone" required/>
-        <select id="formProduct"><option value="">Product Interested In</option><option>Whey Protein</option><option>Mass Gainer</option><option>Whey Isolate</option><option>Pre-Workout</option><option>Creatine</option><option>Shilajit</option><option>Peanut Butter</option><option>Other</option></select>
+        <select id="formProduct">
+          <option value="">Product Interested In</option>
+          <option>Whey Protein</option>
+          <option>Mass Gainer</option>
+          <option>Whey Isolate</option>
+          <option>Pre-Workout</option>
+          <option>Creatine</option>
+          <option>Shilajit</option>
+          <option>Peanut Butter</option>
+          <option>Fish Oil / Vitamins</option>
+          <option>Other</option>
+        </select>
         <textarea placeholder="Your Message" id="formMessage" rows="4"></textarea>
         <button type="submit" class="btn-primary"><i class="fab fa-whatsapp"></i> Send via WhatsApp</button>
       </form>
@@ -315,6 +625,7 @@
   </div>
 </section>
 
+<!-- ===== FOOTER ===== -->
 <footer class="footer">
   <div class="footer-container">
     <div class="footer-brand">
@@ -326,21 +637,70 @@
         <a href="https://www.instagram.com/naveennutrition" target="_blank"><i class="fab fa-instagram"></i></a>
       </div>
     </div>
-    <div class="footer-links"><h4>Quick Links</h4><a href="#home">Home</a><a href="#featured">Featured</a><a href="#products">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></div>
-    <div class="footer-links"><h4>Categories</h4><a href="#products">Whey Protein</a><a href="#products">Mass Gainers</a><a href="#products">Isolate</a><a href="#products">Pre-Workout</a><a href="#products">Vitamins</a></div>
-    <div class="footer-contact"><h4>Contact</h4><p><i class="fas fa-location-dot"></i> Basni, MIA 1st Phase, Jodhpur, RJ</p><p><i class="fab fa-whatsapp"></i> +91 99999 99999</p><p><i class="fab fa-instagram"></i> @naveennutrition</p></div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#featured">Featured</a>
+      <a href="#products">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h4>Categories</h4>
+      <a href="#products">Whey Protein</a>
+      <a href="#products">Mass Gainers</a>
+      <a href="#products">Isolate</a>
+      <a href="#products">Pre-Workout</a>
+      <a href="#products">Vitamins & More</a>
+    </div>
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <p><i class="fas fa-location-dot"></i> Basni, MIA 1st Phase, Jodhpur, RJ</p>
+      <p><i class="fab fa-whatsapp"></i> +91 99999 99999</p>
+      <p><i class="fab fa-instagram"></i> @naveennutrition</p>
+    </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2025 Naveen Nutrition. All rights reserved.</p>
+    <p>© 2025 Naveen Nutrition. All rights reserved. | Jodhpur's Most Trusted Supplement Store</p>
   </div>
 </footer>
 
+<!-- WhatsApp Float -->
 <a href="https://wa.me/919999999999?text=Hi! I'd like to know more about your supplements." target="_blank" class="whatsapp-float">
   <i class="fab fa-whatsapp"></i>
   <span class="wa-tooltip">Order Now!</span>
 </a>
 
-<script src="js/bot.js"></script>
+<!-- Live Sales Popup -->
+<div class="sales-popup" id="salesPopup">
+  <div class="popup-close" id="popupClose">×</div>
+  <div class="popup-icon"><i class="fas fa-fire"></i></div>
+  <div class="popup-text">
+    <strong id="popupName">Someone from Jodhpur</strong>
+    <span id="popupProduct">just ordered ON Gold Standard Whey!</span>
+  </div>
+</div>
+
+<!-- AI Bot -->
+<div class="bot-trigger" id="botTrigger" title="Ask our AI Bot">
+  <i class="fas fa-robot"></i>
+  <span class="bot-badge">AI</span>
+</div>
+<div class="bot-window" id="botWindow">
+  <div class="bot-header">
+    <div class="bot-title"><i class="fas fa-robot"></i> Naveen Nutrition AI</div>
+    <button class="bot-close" id="botClose">×</button>
+  </div>
+  <div class="bot-messages" id="botMessages">
+    <div class="bot-msg bot">👋 Hi! I'm the Naveen Nutrition AI assistant. Ask me anything — which protein to buy, dose, timing, or anything about our store!</div>
+  </div>
+  <div class="bot-input-row">
+    <input type="text" id="botInput" placeholder="Ask about supplements..." autocomplete="off"/>
+    <button id="botSend"><i class="fas fa-paper-plane"></i></button>
+  </div>
+</div>
+
 <script src="js/main.js"></script>
+<script src="js/bot.js"></script>
 </body>
 </html>

@@ -70,7 +70,9 @@ if (form) {
 }
 
 // ===== SCROLL REVEAL =====
-const revealEls = document.querySelectorAll('.why-card, .product-card, .feat-card, .brand-pill, .contact-card, .gallery-item');
+const revealEls = document.querySelectorAll(
+  '.why-card, .product-card, .feat-card, .brand-pill, .contact-card, .gallery-item, .about-feat, .stat-item'
+);
 revealEls.forEach(el => el.classList.add('reveal'));
 
 const observer = new IntersectionObserver((entries) => {
@@ -86,7 +88,7 @@ revealEls.forEach(el => observer.observe(el));
 // ===== ACTIVE NAV LINK ON SCROLL =====
 const sections = document.querySelectorAll('section[id]');
 window.addEventListener('scroll', () => {
-  const scrollY = window.scrollY + 100;
+  const scrollY = window.scrollY + 120;
   sections.forEach(section => {
     const id = section.getAttribute('id');
     const link = document.querySelector(`.nav-link[href="#${id}"]`);
@@ -100,3 +102,60 @@ window.addEventListener('scroll', () => {
     }
   });
 });
+
+// ===== LIVE SALES POPUP =====
+const popup = document.getElementById('salesPopup');
+const popupClose = document.getElementById('popupClose');
+const popupName = document.getElementById('popupName');
+const popupProduct = document.getElementById('popupProduct');
+
+const fakeOrders = [
+  { name: 'Rahul from Jodhpur', product: 'just ordered ON Gold Standard Whey! 💪' },
+  { name: 'Vikram from Basni', product: 'just bought MuscleBlaze Biozyme Whey! 🔥' },
+  { name: 'Arjun from MIA', product: 'just ordered Pure Gain Hard Gainer! 💥' },
+  { name: 'Suresh from Jodhpur', product: 'just bought Fury Pre-Workout! ⚡' },
+  { name: 'Rohit from Jodhpur', product: 'just ordered Platinum Creatine! 🏆' },
+  { name: 'Deepak from Ratanada', product: 'just bought Omega-3 Fish Oil! ✅' },
+  { name: 'Manish from Shastri Nagar', product: 'just ordered Mutant Whey 5LB! 💪' },
+];
+
+let popupTimeout;
+function showPopup() {
+  const order = fakeOrders[Math.floor(Math.random() * fakeOrders.length)];
+  popupName.textContent = order.name;
+  popupProduct.textContent = order.product;
+  popup.classList.add('show');
+  popupTimeout = setTimeout(() => popup.classList.remove('show'), 5000);
+}
+
+popupClose.addEventListener('click', () => {
+  popup.classList.remove('show');
+  clearTimeout(popupTimeout);
+});
+
+setTimeout(() => {
+  showPopup();
+  setInterval(showPopup, 18000);
+}, 6000);
+
+// ===== AI BOT TOGGLE =====
+const botTrigger = document.getElementById('botTrigger');
+const botWindow = document.getElementById('botWindow');
+const botClose = document.getElementById('botClose');
+
+botTrigger.addEventListener('click', () => {
+  botWindow.classList.toggle('open');
+});
+botClose.addEventListener('click', () => {
+  botWindow.classList.remove('open');
+});
+
+// ===== BOT SEND (handled by bot.js) — keyboard shortcut =====
+const botInput = document.getElementById('botInput');
+if (botInput) {
+  botInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      document.getElementById('botSend').click();
+    }
+  });
+}
